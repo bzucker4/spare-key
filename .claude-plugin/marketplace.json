@@ -1,0 +1,17 @@
+{
+  "name": "atlas-creative-spare-key",
+  "owner": {
+    "name": "Atlas Creative",
+    "email": "atlascreative95@gmail.com"
+  },
+  "metadata": {
+    "description": "Spare Key, a release handoff writer by Atlas Creative."
+  },
+  "plugins": [
+    {
+      "name": "spare-key",
+      "source": "./",
+      "description": "Write down how your project gets released, so you're not the only one who can."
+    }
+  ]
+}

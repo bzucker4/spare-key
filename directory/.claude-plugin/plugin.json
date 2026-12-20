@@ -1,0 +1,26 @@
+{
+  "name": "spare-key",
+  "displayName": "Spare Key",
+  "version": "0.1.0",
+  "description": "Draft a release guide from the workflow and manifest files you supply, so someone other than you could ship a release. Read-only.",
+  "author": {
+    "name": "Atlas Creative",
+    "email": "atlascreative95@gmail.com",
+    "url": "https://github.com/bzucker4"
+  },
+  "homepage": "https://github.com/bzucker4/spare-key",
+  "repository": "https://github.com/bzucker4/spare-key",
+  "license": "MIT",
+  "keywords": [
+    "release",
+    "maintainers",
+    "open source",
+    "documentation",
+    "ci",
+    "handoff"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/bzucker4/spare-key/blob/main/directory/README.md",
+  "supportUrl": "https://github.com/bzucker4/spare-key/issues",
+  "privacyPolicyUrl": "https://github.com/bzucker4/spare-key/blob/main/directory/PRIVACY.md"
+}
