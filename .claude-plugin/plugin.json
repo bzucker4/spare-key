@@ -1,0 +1,26 @@
+{
+  "name": "spare-key",
+  "displayName": "Spare Key",
+  "version": "0.1.0",
+  "description": "Write down how your project gets released, so you're not the only one who can. Maps workflows, secrets, version files and hidden outside settings, writes RELEASING.md, and checks it against the repo.",
+  "author": {
+    "name": "Atlas Creative",
+    "email": "atlascreative95@gmail.com",
+    "url": "https://github.com/bzucker4"
+  },
+  "homepage": "https://github.com/bzucker4/spare-key",
+  "repository": "https://github.com/bzucker4/spare-key",
+  "license": "MIT",
+  "keywords": [
+    "release",
+    "maintainers",
+    "open source",
+    "documentation",
+    "ci",
+    "handoff"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/bzucker4/spare-key#readme",
+  "supportUrl": "https://github.com/bzucker4/spare-key/issues",
+  "privacyPolicyUrl": "https://github.com/bzucker4/spare-key/blob/main/PRIVACY.md"
+}
