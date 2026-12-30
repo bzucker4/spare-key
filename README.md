@@ -90,6 +90,7 @@ Spare Key is free and MIT licensed. If it saves your project from a stuck releas
 Also by Atlas Creative:
 
 - [Cold Clone](https://github.com/bzucker4/cold-clone): find out if your README works for a stranger
+- [Asked Twice](https://github.com/bzucker4/asked-twice): find the questions people keep opening issues about
 - [Agent Audit](https://github.com/bzucker4/agent-audit): security check for Claude plugins, skills and MCP servers
 - [Seller Ops](https://github.com/bzucker4/seller-ops): listings, sales summaries and launch kits for digital product sellers
 - [Starter kits and templates](https://atlascreative0.gumroad.com)
